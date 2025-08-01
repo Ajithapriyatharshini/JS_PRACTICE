@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    width: 100vw;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.inner1{
+    height: 350px;
+    width: 350px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inner2{
+    height: 250px;
+    width: 250px;
+    background-color: violet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.inner3{
+    height: 150px;
+    width: 150px;
+    background-color: green;
+}

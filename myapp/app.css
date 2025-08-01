@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: cadetblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px ;
+    position: fixed;
+    width: 100%;
+}
+header >.nav > ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+}
+main{
+    background-color: rgb(44, 212, 61);
+}
+main >.welcom{
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+}
+main >.welcom >button{
+    height: 4
+    0px;
+    width: 200px;
+    font-weight: bold;
+    
+}
+main >.box{
+    height: 350px;
+    background-color:rgb(234, 224, 224);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+main >.box>.lap{
+    height: 300px;
+    width: 300px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 2px 3px 2px;
+}
+main >.box>.lap> img{
+    height: 100px;
+    width: 100px;
+}
+main>.foot{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+}
+main>.foot> button{
+    height: 40px;
+    width: 200px;
+    font-weight: bold;
+
+
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    height: 20px;
+    text-align: center;
+}
